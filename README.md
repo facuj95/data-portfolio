@@ -2,7 +2,7 @@
 
 Industrial Engineer focused on **Data Analytics, Business Intelligence and process automation**. I turn operational and business data into reliable models, clear KPIs and actionable dashboards.
 
-My experience combines industrial operations with hands-on data work: data preparation, relational modeling, KPI development, reporting automation and interactive visualization.
+My experience combines industrial operations with hands-on data work: data preparation, relational modeling, KPI development, reporting automation and interactive visualization. I have also delivered data and automation solutions for independent clients.
 
 ## Core skills
 
@@ -48,6 +48,41 @@ Project tracking relied on multiple Excel files. Stakeholders needed a consolida
 
 [View project documentation and files](https://github.com/facuj95/data-portfolio/releases/tag/loto_index)
 
+## Client projects — Data & Automation
+
+The following projects were delivered for clients. Descriptions are kept at solution level; client names, operational records and confidential datasets are intentionally omitted.
+
+### 3. Multi-client Machine Monitoring Platform
+
+Designed a reusable Looker Studio dashboard template for machine-condition monitoring based on vibration reports.
+
+- Structured a standardized dashboard that could be adapted to different clients by replacing the underlying data source.
+- Presented equipment status, historical evolution and summary tables.
+- Added interactive navigation and links to detailed vibration reports and supporting documentation.
+
+**Tools:** Looker Studio, data modeling, dashboard design.
+
+### 4. Automated Vibration Reports Extraction
+
+Developed a Python solution to retrieve technical vibration reports from a web platform and consolidate the information into historical Excel workbooks.
+
+- Automated browser-based extraction using Selenium and BeautifulSoup.
+- Organized extracted information into an ongoing historical record.
+- Generated Excel outputs with hyperlinks to the corresponding technical reports.
+- Packaged the solution as a Windows executable for operational use by analysts.
+
+**Tools:** Python, Selenium, BeautifulSoup, Excel.
+
+### 5. Automated Reporting with Google Sheets
+
+Developed a reporting workflow that processes spreadsheet data and generates standardized summary tables and PDF reports.
+
+- Automated repetitive reporting tasks using Google Apps Script.
+- Processed data stored in Google Sheets.
+- Generated PDF outputs and summary tables from the source information.
+
+**Tools:** Google Sheets, Google Apps Script.
+
 ## How I approach an analytics project
 
 1. Understand the business question and the decisions the analysis should support.
@@ -55,6 +90,10 @@ Project tracking relied on multiple Excel files. Stakeholders needed a consolida
 3. Structure the data and define relationships and metrics.
 4. Analyze trends, exceptions and performance drivers.
 5. Communicate findings through clear visualizations and recommendations.
+
+## Certifications
+
+- **Data Analyst Associate — DataCamp.** SQL-focused credential.
 
 ## Contact
 
